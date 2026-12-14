@@ -155,9 +155,9 @@ export const wedding = {
     {
       slug: "vidaai",
       name: "Vidaai",
-      start: "2027-01-30T14:00:00+05:30",
+      start: "2027-01-30T07:00:00+05:30",
       dateLabel: "Saturday, 30 January 2027",
-      timeLabel: "2:00 PM",
+      timeLabel: "7:00 AM",
       venue: "TODO: venue name",
       address: "Raiganj, West Bengal",
       mapsUrl: "https://maps.google.com/?q=Raiganj+West+Bengal",
