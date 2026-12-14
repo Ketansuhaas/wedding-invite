@@ -22,6 +22,10 @@ export type WeddingEvent = {
   description?: string;
 };
 
+/** Directions to Anandaloke Bhavan (Soharoi More, NH 12) — the pin a name search gets wrong. */
+const ANANDALOKE_MAPS_URL =
+  "https://www.google.com/maps/dir//J4Q3%2BFPM+Soharoi+More,+NH+12,+Soharai,+West+Bengal+733123,+India/@25.6401245,88.1011719,817m/data=!3m1!1e3!4m17!1m7!3m6!1s0x39fad5e424715a4f:0x13c7ab557caa0bb2!2sSoharoi+More!8m2!3d25.6385763!4d88.1042505!16s%2Fg%2F11jg05yh94!4m8!1m0!1m5!1m1!1s0x39fad5e424715a4f:0x13c7ab557caa0bb2!2m2!1d88.1042505!2d25.6385763!3e3";
+
 export const wedding = {
   // ---------------------------------------------------------------- couple
   partnerA: "Ketan",
@@ -91,7 +95,7 @@ export const wedding = {
       timeLabel: "6:00 PM onwards",
       venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
+      mapsUrl: ANANDALOKE_MAPS_URL,
       description:
         "The couple are blessed by all the elders of the family before starting this journey.",
     },
@@ -103,7 +107,7 @@ export const wedding = {
       timeLabel: "7:00 PM onwards",
       venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
+      mapsUrl: ANANDALOKE_MAPS_URL,
       description: "Henna, music, and the start of the celebrations.",
     },
     {
@@ -114,7 +118,7 @@ export const wedding = {
       timeLabel: "11:00 AM",
       venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
+      mapsUrl: ANANDALOKE_MAPS_URL,
       description: "Turmeric, teasing, and a great deal of noise.",
     },
     {
@@ -125,7 +129,7 @@ export const wedding = {
       timeLabel: "7:00 PM",
       venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
+      mapsUrl: ANANDALOKE_MAPS_URL,
       description: "Rings exchanged, with the Sangeet following straight after.",
     },
     {
@@ -136,7 +140,7 @@ export const wedding = {
       timeLabel: "8:00 PM onwards",
       venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
+      mapsUrl: ANANDALOKE_MAPS_URL,
       description:
         "Dinner, dancing, and performances nobody rehearsed nearly enough.",
     },
@@ -148,7 +152,7 @@ export const wedding = {
       timeLabel: "9:00 PM",
       venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
+      mapsUrl: ANANDALOKE_MAPS_URL,
       description: "The main event.",
     },
     {
@@ -159,7 +163,7 @@ export const wedding = {
       timeLabel: "7:00 AM",
       venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
+      mapsUrl: ANANDALOKE_MAPS_URL,
       description: "The send-off, and the last of the Raiganj celebrations.",
     },
     {
