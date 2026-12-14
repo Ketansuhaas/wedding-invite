@@ -172,9 +172,9 @@ export const wedding = {
       start: "2027-02-02T19:00:00+05:30",
       dateLabel: "Tuesday, 2 February 2027",
       timeLabel: "7:00 PM onwards",
-      venue: "Santo Lawns",
+      venue: "Santho Lawns",
       address: "Pondicherry",
-      mapsUrl: "https://maps.google.com/?q=Santo+Lawns+Pondicherry",
+      mapsUrl: "https://maps.google.com/?q=Santho+Lawns+Pondicherry",
       description:
         "In Pondicherry, after the Raiganj celebrations — and a very long photo queue.",
     },
