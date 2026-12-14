@@ -106,6 +106,16 @@ export default function EventsPage() {
                             {event.description}
                           </p>
                         )}
+                        <p className="mt-2 text-sm text-ink">
+                          <a
+                            href={event.mapsUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline decoration-gold/60 underline-offset-4 transition-colors hover:text-gold"
+                          >
+                            {event.venue}, {event.address}
+                          </a>
+                        </p>
                       </div>
                     </div>
                   </li>
