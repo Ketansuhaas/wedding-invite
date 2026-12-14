@@ -80,7 +80,6 @@ export const wedding = {
   // Everything except the Reception is in Raiganj; the Reception is in
   // Pondicherry, after the Vidaai.
   //
-  // TODO: fill in the venue names and addresses — they all say TODO below.
   // Add or remove entries freely; the Events page and the home page summary
   // read from this one list.
   events: [
@@ -90,9 +89,9 @@ export const wedding = {
       start: "2027-01-27T18:00:00+05:30",
       dateLabel: "Wednesday, 27 January 2027",
       timeLabel: "6:00 PM onwards",
-      venue: "TODO: venue name",
+      venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Raiganj+West+Bengal",
+      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
       description:
         "The couple are blessed by all the elders of the family before starting this journey.",
     },
@@ -102,9 +101,9 @@ export const wedding = {
       start: "2027-01-27T19:00:00+05:30",
       dateLabel: "Wednesday, 27 January 2027",
       timeLabel: "7:00 PM onwards",
-      venue: "TODO: venue name",
+      venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Raiganj+West+Bengal",
+      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
       description: "Henna, music, and the start of the celebrations.",
     },
     {
@@ -113,9 +112,9 @@ export const wedding = {
       start: "2027-01-28T11:00:00+05:30",
       dateLabel: "Thursday, 28 January 2027",
       timeLabel: "11:00 AM",
-      venue: "TODO: venue name",
+      venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Raiganj+West+Bengal",
+      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
       description: "Turmeric, teasing, and a great deal of noise.",
     },
     {
@@ -124,9 +123,9 @@ export const wedding = {
       start: "2027-01-28T19:00:00+05:30",
       dateLabel: "Thursday, 28 January 2027",
       timeLabel: "7:00 PM",
-      venue: "TODO: venue name",
+      venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Raiganj+West+Bengal",
+      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
       description: "Rings exchanged, with the Sangeet following straight after.",
     },
     {
@@ -135,21 +134,21 @@ export const wedding = {
       start: "2027-01-28T20:00:00+05:30",
       dateLabel: "Thursday, 28 January 2027",
       timeLabel: "8:00 PM onwards",
-      venue: "TODO: venue name",
+      venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Raiganj+West+Bengal",
+      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
       description:
         "Dinner, dancing, and performances nobody rehearsed nearly enough.",
     },
     {
       slug: "shaadi",
       name: "Shaadi",
-      start: "2027-01-29T18:00:00+05:30",
+      start: "2027-01-29T21:00:00+05:30",
       dateLabel: "Friday, 29 January 2027",
-      timeLabel: "6:00 PM",
-      venue: "TODO: venue name",
+      timeLabel: "9:00 PM",
+      venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Raiganj+West+Bengal",
+      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
       description: "The main event.",
     },
     {
@@ -158,9 +157,9 @@ export const wedding = {
       start: "2027-01-30T07:00:00+05:30",
       dateLabel: "Saturday, 30 January 2027",
       timeLabel: "7:00 AM",
-      venue: "TODO: venue name",
+      venue: "Anandaloke Bhavan",
       address: "Raiganj, West Bengal",
-      mapsUrl: "https://maps.google.com/?q=Raiganj+West+Bengal",
+      mapsUrl: "https://maps.google.com/?q=Anandaloke+Bhavan+Raiganj+West+Bengal",
       description: "The send-off, and the last of the Raiganj celebrations.",
     },
     {
@@ -169,9 +168,9 @@ export const wedding = {
       start: "2027-02-02T19:00:00+05:30",
       dateLabel: "Tuesday, 2 February 2027",
       timeLabel: "7:00 PM onwards",
-      venue: "TODO: venue name",
+      venue: "Santo Lawns",
       address: "Pondicherry",
-      mapsUrl: "https://maps.google.com/?q=Pondicherry",
+      mapsUrl: "https://maps.google.com/?q=Santo+Lawns+Pondicherry",
       description:
         "In Pondicherry, after the Raiganj celebrations — and a very long photo queue.",
     },
